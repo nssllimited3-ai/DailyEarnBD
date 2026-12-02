@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "838835398512",
+    "project_id": "daily-earn-bd-d9beb",
+    "storage_bucket": "daily-earn-bd-d9beb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838835398512:android:2fd6dfa9ee919e5c7c51b5",
+        "android_client_info": {
+          "package_name": "com.dailyearnbd.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDynzlBtGY_V3VqQ4uv4GgUgMEzSG8yqaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
